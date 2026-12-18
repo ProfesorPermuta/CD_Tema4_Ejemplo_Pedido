@@ -29,7 +29,7 @@ classDiagram
 
 Usa `@BeforeEach` para preparar el pedido. ¿Hace falta algún mock? Razona la respuesta.
 
-## Qué se pide:
+## Qué se pide
 
 1. **Diseña** las pruebas por escrito con la plantilla: casos normales, valores límite y casos de error.
 2. **Programa** la clase y sus tests con JUnit 5, siguiendo el formato AAA.
